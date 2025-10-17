@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection - Swag of Jaipur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="catalog.html" class="active">Catalog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="catalog-container">
+        <h1>EXPLORE THE COLLECTION</h1>
+        <div class="product-grid">
+            <!-- Product 1 - Football Jersey -->
+            <div class="product-card" onclick="openJerseyModal()">
+                <div class="product-image">
+                    <img src="assets/jerseys/city-jersey.jpeg" alt="Football Jersey">
+                </div>
+                <h3>FOOTBALL JERSEYS</h3>
+            </div>
+
+            <!-- Jersey Modal -->
+            <div id="jerseyModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('jerseyModal')">&times;</span>
+                    <h2>FOOTBALL JERSEYS</h2>
+                    <div class="modal-products-grid">
+                        <!-- Jersey 1 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/man-city front.webp" alt="Manchester City Jersey">
+                                <span class="price-tag">₹2,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Manchester City Home Jersey 2025</h3>
+                                <p>Official 2025 home jersey with premium fabric and team crest</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Jersey 2 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/city-jersey.jpeg" alt="Manchester City Away Jersey">
+                                <span class="price-tag">₹2,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Manchester City Away Jersey 2025</h3>
+                                <p>Official 2025 away jersey with moisture-wicking technology</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Jersey 3 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/chelsea.jpeg" alt="Chelsea FC Jersey">
+                                <span class="price-tag">₹2,799</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Chelsea FC Home Jersey 2024</h3>
+                                <p>Official 2024 home jersey with authentic team details</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Jersey 4 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/ac-milan.jpeg" alt="AC Milan Jersey">
+                                <span class="price-tag">₹2,899</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>AC Milan Home Jersey 2024</h3>
+                                <p>Official 2024 home jersey with premium design and comfort</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jersey 5 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/ac-milan.jpeg" alt="AC Milan Home Jersey">
+                                <span class="price-tag">₹2,899</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>AC Milan Home Jersey 2024</h3>
+                                <p>Official 2024 home jersey with premium design and comfort</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jersey 6 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/chelsea.jpeg" alt="Chelsea FC Away Jersey">
+                                <span class="price-tag">₹2,699</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Chelsea FC Away Jersey 2024</h3>
+                                <p>Lightweight away jersey with breathable fabric technology</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jersey 7 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/man-city front.webp" alt="Manchester City Third Kit">
+                                <span class="price-tag">₹3,199</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Manchester City Third Kit 2025</h3>
+                                <p>Limited edition third kit with exclusive design elements</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jersey 8 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/city-jersey.jpeg" alt="Manchester City Training Jersey">
+                                <span class="price-tag">₹2,499</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Manchester City Training Jersey</h3>
+                                <p>Performance training jersey with moisture management technology</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jersey 9 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jerseys/ac-milan.jpeg" alt="AC Milan Home Jersey">
+                                <span class="price-tag">₹2,899</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>AC Milan Home Jersey 2024</h3>
+                                <p>Official 2024 home jersey with premium design and comfort</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 2 - Jackets -->
+            <div class="product-card" onclick="openJacketModal()">
+                <div class="product-image">
+                    <img src="assets/jackets/jacket 3.jpg" alt="Jacket">
+                </div>
+                <h3>JACKETS</h3>
+            </div>
+
+            <!-- Jacket Modal -->
+            <div id="jacketModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('jacketModal')">&times;</span>
+                    <h2>JACKETS</h2>
+                    <div class="modal-products-grid">
+                        <!-- Jacket 1 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/ferrari-jacket.webp" alt="Ferrari Jacket">
+                                <span class="price-tag">₹3,499</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Ferrari Racing Jacket</h3>
+                                <p>Premium racing jacket with authentic Ferrari branding</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Jacket 2 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 3.jpg" alt="Premium Jacket">
+                                <span class="price-tag">₹2,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Premium Urban Jacket</h3>
+                                <p>Stylish urban jacket with water-resistant material</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Jacket 3 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 4.jpeg" alt="Streetwear Jacket">
+                                <span class="price-tag">₹2,799</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Streetwear Bomber Jacket</h3>
+                                <p>Classic bomber jacket with modern streetwear design</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Jacket 4 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 5.jpeg" alt="Denim Jacket">
+                                <span class="price-tag">₹2,499</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Classic Denim Jacket</h3>
+                                <p>Timeless denim jacket with customizable patches</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jacket 5 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 6.jpeg" alt="Varsity Jacket">
+                                <span class="price-tag">₹3,299</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Varsity Letterman Jacket</h3>
+                                <p>Authentic varsity jacket with wool body and leather sleeves</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jacket 6 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 7.jpeg" alt="Winter Jacket">
+                                <span class="price-tag">₹3,799</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Winter Puffer Jacket</h3>
+                                <p>Insulated winter jacket with thermal lining</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jacket 7 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 8.avif" alt="Track Jacket">
+                                <span class="price-tag">₹2,299</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Track Jacket</h3>
+                                <p>Lightweight track jacket with side stripes</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Jacket 8 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/redbull-jacket.jpeg" alt="Red Bull Jacket">
+                                <span class="price-tag">₹3,599</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Red Bull Racing Jacket</h3>
+                                <p>Official Red Bull racing jacket with team branding</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 3 - Hoodies -->
+            <div class="product-card" onclick="openHoodieModal()">
+                <div class="product-image">
+                    <img src="assets/jackets/jacket 3.jpg" alt="Hoodie">
+                </div>
+                <h3>HOODIES</h3>
+            </div>
+
+            <!-- Hoodie Modal -->
+            <div id="hoodieModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('hoodieModal')">&times;</span>
+                    <h2>HOODIES</h2>
+                    <div class="modal-products-grid">
+                        <!-- Hoodie 1 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 3.jpg" alt="Urban Hoodie">
+                                <span class="price-tag">₹1,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Urban Street Hoodie</h3>
+                                <p>Comfortable hoodie with streetwear design</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Hoodie 2 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 4.jpeg" alt="Graphic Hoodie">
+                                <span class="price-tag">₹2,299</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Graphic Print Hoodie</h3>
+                                <p>Hoodie with custom graphic prints</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Hoodie 3 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 5.jpeg" alt="Oversized Hoodie">
+                                <span class="price-tag">₹2,499</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Oversized Comfort Hoodie</h3>
+                                <p>Relaxed fit hoodie for maximum comfort</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Hoodie 4 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 6.jpeg" alt="Zip Hoodie">
+                                <span class="price-tag">₹2,199</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Full Zip Hoodie</h3>
+                                <p>Classic zip-up hoodie with kangaroo pocket</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Hoodie 5 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 7.jpeg" alt="Cropped Hoodie">
+                                <span class="price-tag">₹1,799</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Cropped Hoodie</h3>
+                                <p>Trendy cropped hoodie perfect for layering</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Hoodie 6 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/jackets/jacket 8.avif" alt="Pullover Hoodie">
+                                <span class="price-tag">₹1,899</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Pullover Hoodie</h3>
+                                <p>Classic pullover style with drawstring hood</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 4 - T-Shirts -->
+            <div class="product-card" onclick="openTShirtModal()">
+                <div class="product-image">
+                    <img src="assets/t-shirts/t-shirt 1.avif" alt="T-Shirt">
+                </div>
+                <h3>T-SHIRTS</h3>
+            </div>
+
+            <!-- T-Shirt Modal -->
+            <div id="tShirtModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('tShirtModal')">&times;</span>
+                    <h2>T-SHIRTS</h2>
+                    <div class="modal-products-grid">
+                        <!-- T-Shirt 1 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/t-shirt 1.avif" alt="Basic T-Shirt">
+                                <span class="price-tag">₹799</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Basic Cotton T-Shirt</h3>
+                                <p>Soft and comfortable 100% cotton t-shirt</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- T-Shirt 2 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/t-shirt 2.avif" alt="Graphic T-Shirt">
+                                <span class="price-tag">₹999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Graphic Print T-Shirt</h3>
+                                <p>T-shirt with unique graphic design</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- T-Shirt 3 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/t-shirt 3.avif" alt="Striped T-Shirt">
+                                <span class="price-tag">₹899</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Striped Casual T-Shirt</h3>
+                                <p>Classic striped t-shirt for everyday wear</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- T-Shirt 4 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/T-shirt 4.jpeg" alt="Polo T-Shirt">
+                                <span class="price-tag">₹1,199</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Polo T-Shirt</h3>
+                                <p>Classic polo with collar and button placket</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- T-Shirt 5 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/t-shirt 5.avif" alt="Oversized T-Shirt">
+                                <span class="price-tag">₹1,099</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Oversized Fit T-Shirt</h3>
+                                <p>Relaxed fit oversized t-shirt</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- T-Shirt 6 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/t-shirt 6.jpeg" alt="V-Neck T-Shirt">
+                                <span class="price-tag">₹849</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>V-Neck T-Shirt</h3>
+                                <p>Classic v-neck design for a stylish look</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- T-Shirt 7 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/t-shirt 7.jpeg" alt="Pocket T-Shirt">
+                                <span class="price-tag">₹949</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Pocket T-Shirt</h3>
+                                <p>T-shirt with chest pocket detail</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- T-Shirt 8 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/t-shirts/t-shirt 8.avif" alt="Longline T-Shirt">
+                                <span class="price-tag">₹1,049</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Longline T-Shirt</h3>
+                                <p>Extended length t-shirt for a modern fit</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 5 - Sneakers -->
+            <div class="product-card" onclick="openSneakerModal()">
+                <div class="product-image">
+                    <img src="assets/sneakers/air-force-1.jpeg" alt="Sneakers">
+                </div>
+                <h3>SNEAKERS</h3>
+            </div>
+
+            <!-- Sneaker Modal -->
+            <div id="sneakerModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('sneakerModal')">&times;</span>
+                    <h2>SNEAKERS</h2>
+                    <div class="modal-products-grid">
+                        <!-- Sneaker 1 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/air-force-1.jpeg" alt="Nike Air Force 1">
+                                <span class="price-tag">₹7,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Nike Air Force 1</h3>
+                                <p>Classic basketball sneakers with premium leather</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Sneaker 2 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/nike-dunk-low.avif" alt="Nike Dunk Low">
+                                <span class="price-tag">₹8,499</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Nike Dunk Low</h3>
+                                <p>Iconic skate-inspired sneakers</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Sneaker 3 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/puma palermo.jpeg" alt="Puma Palermo">
+                                <span class="price-tag">₹6,499</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Puma Palermo</h3>
+                                <p>Retro running sneakers with modern comfort</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Sneaker 4 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/samba 3.webp" alt="Adidas Samba">
+                                <span class="price-tag">₹7,299</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Adidas Samba</h3>
+                                <p>Legendary indoor soccer sneakers</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Sneaker 5 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/sneakers 5.avif" alt="Running Sneakers">
+                                <span class="price-tag">₹5,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Performance Running Sneakers</h3>
+                                <p>Lightweight running shoes with cushioning</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Sneaker 6 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/sneakers 6.avif" alt="Casual Sneakers">
+                                <span class="price-tag">₹4,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Casual Street Sneakers</h3>
+                                <p>Everyday sneakers for casual wear</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Sneaker 7 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/sneakers 7.jpeg" alt="High Top Sneakers">
+                                <span class="price-tag">₹6,799</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>High Top Sneakers</h3>
+                                <p>Classic high-top design with ankle support</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Sneaker 8 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/sneakers/sneakers 8.avif" alt="Designer Sneakers">
+                                <span class="price-tag">₹9,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Designer Limited Edition</h3>
+                                <p>Exclusive limited edition designer sneakers</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 - Lowers -->
+            <div class="product-card" onclick="openLowerModal()">
+                <div class="product-image">
+                    <img src="assets/Lowers/lower 2.avif" alt="Lowers">
+                </div>
+                <h3>LOWERS</h3>
+            </div>
+
+            <!-- Lower Modal -->
+            <div id="lowerModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('lowerModal')">&times;</span>
+                    <h2>LOWERS</h2>
+                    <div class="modal-products-grid">
+                        <!-- Lower 1 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/lower 2.avif" alt="Track Pants">
+                                <span class="price-tag">₹1,499</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Track Pants</h3>
+                                <p>Comfortable track pants with elastic waistband</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Lower 2 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/lower 3.avif" alt="Joggers">
+                                <span class="price-tag">₹1,299</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Joggers</h3>
+                                <p>Stylish joggers with drawstring closure</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Lower 3 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/lower 4.jpeg" alt="Cargo Pants">
+                                <span class="price-tag">₹1,799</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Cargo Pants</h3>
+                                <p>Functional cargo pants with multiple pockets</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Lower 4 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/Lower 1.jpg" alt="Denim Jeans">
+                                <span class="price-tag">₹1,999</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Denim Jeans</h3>
+                                <p>Classic denim jeans with comfortable fit</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Lower 5 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/lower 6.jpeg" alt="Shorts">
+                                <span class="price-tag">₹899</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Casual Shorts</h3>
+                                <p>Lightweight casual shorts for summer</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Lower 6 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/lower 7.jpeg" alt="Formal Trousers">
+                                <span class="price-tag">₹1,599</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Formal Trousers</h3>
+                                <p>Smart formal trousers for office wear</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Lower 7 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/lower 8.webp" alt="Sports Leggings">
+                                <span class="price-tag">₹1,199</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Sports Leggings</h3>
+                                <p>Stretchable sports leggings for workouts</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+
+                        <!-- Lower 8 -->
+                        <div class="modal-product-card">
+                            <div class="modal-product-image">
+                                <img src="assets/Lowers/lower 5.jpeg" alt="Chinos">
+                                <span class="price-tag">₹1,399</span>
+                            </div>
+                            <div class="product-details">
+                                <h3>Chinos</h3>
+                                <p>Versatile chinos for casual occasions</p>
+                                <a href="https://instagram.com/yashvardhan__22" target="_blank" class="dm-button">DM TO ORDER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+        <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SWAG OF JAIPUR</h3>
+                <p>Where Street Meets Royalty</p>
+                <div class="social-icons">
+                    <a href="https://instagram.com/yashvardhan__22" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" target="_blank" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" target="_blank" aria-label="Pinterest">
+                        <i class="fab fa-pinterest"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Shop</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-envelope"></i> contact@swagofjaipur.com</li>
+                    <li><i class="fas fa-phone"></i> +91 12345 67890</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Jaipur, Rajasthan, India</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe for updates and exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Swag of Jaipur. All Rights Reserved.</p>
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+                <i class="fab fa-google-pay"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
